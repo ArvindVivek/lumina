@@ -1,4 +1,4 @@
-// KL Web 1.1.6, from kitchenlabs-kit/web/kl-web/lib/ai.ts. Kit-owned: change it in the kit, then run scripts/sync-web-kit.sh.
+// KL Web 1.1.9, from kitchenlabs-kit/web/kl-web/lib/ai.ts. Kit-owned: change it in the kit, then run scripts/sync-web-kit.sh.
 // The one file in a Kitchen Labs web app that talks to a model.
 //
 // Org rule: every AI call goes to the Claude API first (ANTHROPIC_API_KEY), falls back to OpenAI
@@ -355,7 +355,7 @@ function splitTypedEnum(node: Record<string, unknown>): Record<string, unknown> 
     return [isConst ? { ...rest, type: t, const: constant } : { ...rest, type: t, enum: own }];
   });
   if (!branches.length) return node;
-  const split = branches.length === 1 ? branches[0] : { anyOf: branches };
+  const split = branches.length > 1 ? { anyOf: branches } : (branches[0] ?? node);
   return description === undefined ? split : { description, ...split };
 }
 
@@ -577,7 +577,7 @@ function checkStreamedAnswer(req: JSONRequest, text: string): void {
 
 function signalFor(req: TextRequest, ms: number, extra?: AbortSignal): AbortSignal {
   const signals = [AbortSignal.timeout(ms), req.signal, extra].filter((s): s is AbortSignal => !!s);
-  return signals.length === 1 ? signals[0] : AbortSignal.any(signals);
+  return signals.length > 1 ? AbortSignal.any(signals) : (signals[0] ?? AbortSignal.timeout(ms));
 }
 
 async function post(
@@ -642,7 +642,7 @@ function noteFallback(from: Provider, to: Provider, err: AIError): void {
 
 /** When every provider fails, the first one's error says most, unless it simply wasn't set up. */
 function mostUseful(errors: AIError[]): AIError {
-  return errors.find((e) => e.code !== "not_configured") ?? errors[errors.length - 1];
+  return errors.find((e) => e.code !== "not_configured") ?? errors.at(-1) ?? new AIError("not_configured");
 }
 
 // ---------------------------------------------------------------------------------------------
@@ -724,18 +724,21 @@ export async function generateJSON<T>(req: JSONRequest): Promise<T> {
   const started = performance.now();
   const errors: AIError[] = [];
   for (let i = 0; ; i++) {
-    const last = i === order.length - 1;
+    const provider = order[i];
+    if (!provider) throw mostUseful(errors);
+    const next = order[i + 1];
+    const last = next === undefined;
     const budget = budgetFor(total, started, last);
     try {
-      return order[i] === "anthropic" ? await claudeJSON<T>(req, budget) : await openAIJSON<T>(req, budget);
+      return provider === "anthropic" ? await claudeJSON<T>(req, budget) : await openAIJSON<T>(req, budget);
     } catch (err) {
       const e = toAIError(err);
       errors.push(e);
-      if (last || !shouldFallBack(e, req)) {
-        noteGaveUp(order[i], e);
-        throw last ? mostUseful(errors) : e;
+      if (!next || !shouldFallBack(e, req)) {
+        noteGaveUp(provider, e);
+        throw next ? e : mostUseful(errors);
       }
-      noteFallback(order[i], order[i + 1], e);
+      noteFallback(provider, next, e);
     }
   }
 }
@@ -926,11 +929,14 @@ async function* streamDeltas(req: TextRequest | JSONRequest, label: string): Asy
   const started = performance.now();
   const errors: AIError[] = [];
   for (let i = 0; ; i++) {
-    const last = i === order.length - 1;
+    const provider = order[i];
+    if (!provider) throw mostUseful(errors);
+    const next = order[i + 1];
+    const last = next === undefined;
     // The whole remaining budget: a Claude stream that a fallback follows has its own
     // first-delta deadline instead.
     const remaining = budgetFor(total, started, true);
-    const source = order[i] === "anthropic" ? claudeDeltas(req, label, remaining, !last) : openAIDeltas(req, label, remaining);
+    const source = provider === "anthropic" ? claudeDeltas(req, label, remaining, !last) : openAIDeltas(req, label, remaining);
     let yielded = false;
     try {
       for await (const delta of source) {
@@ -942,11 +948,11 @@ async function* streamDeltas(req: TextRequest | JSONRequest, label: string): Asy
       const e = toAIError(err);
       if (yielded) throw e;
       errors.push(e);
-      if (last || !shouldFallBack(e, req)) {
-        noteGaveUp(order[i], e);
-        throw last ? mostUseful(errors) : e;
+      if (!next || !shouldFallBack(e, req)) {
+        noteGaveUp(provider, e);
+        throw next ? e : mostUseful(errors);
       }
-      noteFallback(order[i], order[i + 1], e);
+      noteFallback(provider, next, e);
     }
   }
 }

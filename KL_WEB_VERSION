@@ -1,6 +1,6 @@
 # KL Web, vendored from kitchenlabs-kit by scripts/sync-web-kit.sh. Do not edit.
-version=1.1.6
-content=c4fe90fff486
+version=1.1.9
+content=7953d06a1f33
 files:
 components/kl/Button.tsx
 components/kl/Card.tsx
@@ -26,5 +26,8 @@ lib/kl/contrast.ts
 lib/kl/demo.ts
 lib/kl/fonts.ts
 lib/kl/motion.ts
+lib/kl/pulse-react.ts
+lib/kl/pulse-route.ts
+lib/kl/pulse.ts
 lib/kl/rate-limit.ts
 styles/kl-tokens.css
