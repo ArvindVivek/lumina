@@ -39,4 +39,4 @@ maps are shown by name.
 The match feed Lumina is built from doesn't include them, so Lumina doesn't guess.
 
 ## Privacy
-See the [privacy policy](https://kitchenlabs-one.vercel.app/apps/lumina/privacy).
+See the [privacy policy](/privacy).
