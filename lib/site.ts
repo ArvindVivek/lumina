@@ -10,7 +10,7 @@ export const site = {
     "VALORANT match analytics and an AI coach for pro play: player, team and round breakdowns from 32 VCT Americas playoff series.",
   /** Production URL, no trailing slash. Makes share-image URLs absolute. */
   url: "https://lumina-ten-amber.vercel.app",
-  /** Brand key: privacy and support links live at kitchenlabs-one.vercel.app/apps/<slug>/. */
+  /** Brand key in kitchenlabs-kit. */
   slug: "lumina",
   /** A public showcase: robots.ts allows crawling and sitemap.ts lists the pages. */
   isPublic: true,

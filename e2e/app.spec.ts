@@ -34,6 +34,8 @@ const PAGES: [string, RegExp][] = [
   [`/macro-review?team=${C9}`, /Cloud9/],
   ["/scenario-analysis", /Scenario lab/],
   ["/debug", /About the data/],
+  ["/privacy", /Lumina Privacy Policy/],
+  ["/support", /Lumina Support/],
 ]
 
 for (const [path, heading] of PAGES) {
@@ -52,6 +54,13 @@ for (const [path, heading] of PAGES) {
     expect(overflow).toBeLessThanOrEqual(0)
   })
 }
+
+test("the footer links to this site's own privacy and support pages", async ({ page }) => {
+  await page.goto("/")
+  const footer = page.locator("footer")
+  await expect(footer.getByRole("link", { name: "Privacy" })).toHaveAttribute("href", "/privacy")
+  await expect(footer.getByRole("link", { name: "Support" })).toHaveAttribute("href", "/support")
+})
 
 test("an unknown page is a themed 404", async ({ page }) => {
   const res = await page.goto("/series/does-not-exist")

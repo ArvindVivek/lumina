@@ -74,3 +74,8 @@ ones (`NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SER
   `model` field. `scripts/leak-check.mjs` (in the gate) fails if `/openai|gpt-|anthropic|claude/i` appears in
   `.next/static` or the prerendered `.next/server/app/**/*.{html,rsc}`. Server code, env names,
   `docs/AI.md` and `docs/CREDITS.md` (not linked from the app) keep the real names.
+
+## Privacy and support pages (2026-12-23)
+- This site has its own `/privacy` and `/support`: `docs/PRIVACY.md` and `docs/SUPPORT.md`, rendered at build time by
+  `lib/legal.ts`. Edit those files and deploy. The Kitchen Labs studio site no longer lists this project or hosts
+  its legal pages (owner), so never use the kit's `privacyUrl`/`supportUrl` here.

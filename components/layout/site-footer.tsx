@@ -1,6 +1,6 @@
 import Link from "next/link"
-import { COPYRIGHT, privacyUrl, supportUrl } from "@/components/kl"
-import { RIOT_DISCLAIMER, site } from "@/lib/site"
+import { COPYRIGHT } from "@/components/kl"
+import { RIOT_DISCLAIMER } from "@/lib/site"
 
 /** "© 2026 Kitchen Labs", the privacy and support links, and Riot's required fan-project notice. */
 export function SiteFooter() {
@@ -12,8 +12,8 @@ export function SiteFooter() {
           <p>{COPYRIGHT}</p>
           <nav aria-label="About this app" className="flex flex-wrap items-center justify-center">
             <Link href="/debug" className={link}>About the data</Link>
-            <a href={privacyUrl(site.slug)} className={link}>Privacy</a>
-            <a href={supportUrl(site.slug)} className={link}>Support</a>
+            <Link href="/privacy" className={link}>Privacy</Link>
+            <Link href="/support" className={link}>Support</Link>
           </nav>
         </div>
         <p className="mt-3 text-center text-[13px] leading-relaxed text-ink-2 sm:text-left">
