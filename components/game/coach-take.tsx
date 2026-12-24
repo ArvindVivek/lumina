@@ -2,7 +2,7 @@
 
 import { useState } from "react"
 import { Info, Sparkles } from "lucide-react"
-import { Button, Icon } from "@/components/kl"
+import { Button, Icon } from "@arvindvivek/kl-web/look"
 import type { CoachNote } from "@/lib/llm/coach-types"
 
 const KIND_LABEL = { strength: "Strength", weakness: "Fix", pattern: "Pattern" } as const

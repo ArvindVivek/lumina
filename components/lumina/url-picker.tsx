@@ -1,8 +1,8 @@
 "use client"
 
 import { useRouter } from "next/navigation"
-import { Field, Select } from "@/components/kl"
-import { cn } from "@/lib/kl/cn"
+import { Field, Select } from "@arvindvivek/kl-web/look"
+import { cn } from "@arvindvivek/kl-web/cn"
 
 /**
  * A labelled select that navigates when it changes (the page reads the choice from the URL, so

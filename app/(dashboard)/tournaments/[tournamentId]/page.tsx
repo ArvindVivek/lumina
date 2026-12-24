@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { Map as MapIcon, Swords, Trophy, Users } from "lucide-react"
-import { SectionHeader, StatTile } from "@/components/kl"
+import { SectionHeader, StatTile } from "@arvindvivek/kl-web/look"
 import { PageHeader } from "@/components/lumina/page-header"
 import { SeriesCard } from "@/components/lumina/series-card"
 import { dateRange } from "@/components/lumina/format"

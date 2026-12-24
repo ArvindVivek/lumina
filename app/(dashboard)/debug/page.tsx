@@ -1,6 +1,6 @@
 import type { Metadata } from "next"
 import { Database } from "lucide-react"
-import { Card, SectionHeader } from "@/components/kl"
+import { Card, SectionHeader } from "@arvindvivek/kl-web/look"
 import { PageHeader } from "@/components/lumina/page-header"
 import { dateRange } from "@/components/lumina/format"
 import { getDb } from "@/lib/data"

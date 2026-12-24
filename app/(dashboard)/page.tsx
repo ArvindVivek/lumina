@@ -1,6 +1,6 @@
 import Link from "next/link"
 import { ArrowRight, Crosshair, FlaskConical, Map as MapIcon, Sparkles, Swords, Target, Trophy, type LucideIcon } from "lucide-react"
-import { Card, Icon, SectionHeader, StatTile } from "@/components/kl"
+import { Card, Icon, SectionHeader, StatTile } from "@arvindvivek/kl-web/look"
 import { PageHeader } from "@/components/lumina/page-header"
 import { SeriesCard } from "@/components/lumina/series-card"
 import { TeamBadge } from "@/components/lumina/team-badge"

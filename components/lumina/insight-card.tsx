@@ -1,6 +1,6 @@
 import type { ReactNode } from "react"
 import type { LucideIcon } from "lucide-react"
-import { Badge, Card, Icon } from "@/components/kl"
+import { Badge, Card, Icon } from "@arvindvivek/kl-web/look"
 import type { ConfidenceScore } from "@/lib/analytics/types"
 
 const CONFIDENCE = {

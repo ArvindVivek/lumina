@@ -12,11 +12,12 @@
     "e2e": "playwright test",
     "fixtures": "node scripts/fixtures/build-fixtures.mjs --tournaments=826992,800680,757321 --catalog=scripts/fixtures/catalog.json --out=lib/data/fixtures/matches.json",
     "screenshots": "node \"../../../Kitchen Labs/kitchenlabs-kit/tools/capture/capture-web.mjs\" docs/marketing/capture.json",
-    "kit:check": "bash \"../../../Kitchen Labs/kitchenlabs-kit/scripts/sync-web-kit.sh\" . --check",
+    "kit:check": "kl-web check",
     "leak-check": "node scripts/leak-check.mjs",
     "gate": "npm run kit:check && npm run typecheck && npm run lint && npm run test && npm run build && npm run leak-check"
   },
   "dependencies": {
+    "@arvindvivek/kl-web": "2.0.0",
     "clsx": "^2.1.1",
     "lucide-react": "^1.28.0",
     "motion": "^12.43.0",

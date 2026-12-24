@@ -1,6 +1,6 @@
 # Lumina design
 
-KL Web (`components/kl`, `styles/kl-tokens.css`) with Lumina's rose accent. Light and dark, following
+KL Web (`@arvindvivek/kl-web`) with Lumina's rose accent. Light and dark, following
 the system setting, with a toggle.
 
 ## Palette (for `kitchenlabs-kit/brand/lumina/palette.json`)

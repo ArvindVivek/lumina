@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import { ChevronRight } from "lucide-react"
-import { Icon } from "@/components/kl"
+import { Icon } from "@arvindvivek/kl-web/look"
 import { PageHeader } from "@/components/lumina/page-header"
 import { TeamBadge } from "@/components/lumina/team-badge"
 import { pct } from "@/components/lumina/format"

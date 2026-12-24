@@ -1,4 +1,4 @@
-import { cn } from "@/lib/kl/cn"
+import { cn } from "@arvindvivek/kl-web/cn"
 import { teamCode } from "@/lib/data/names"
 
 const SIZES = {

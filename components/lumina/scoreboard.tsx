@@ -1,6 +1,6 @@
 import Link from "next/link"
-import { Card } from "@/components/kl"
-import { cn } from "@/lib/kl/cn"
+import { Card } from "@arvindvivek/kl-web/look"
+import { cn } from "@arvindvivek/kl-web/cn"
 import { agentLabel } from "@/lib/data/names"
 import type { ScoreboardLine } from "@/lib/data/queries"
 import { TeamBadge } from "./team-badge"

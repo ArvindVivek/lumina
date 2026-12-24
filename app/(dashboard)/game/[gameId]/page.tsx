@@ -1,6 +1,6 @@
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
-import { Card, SectionHeader, StatTile } from "@/components/kl"
+import { Card, SectionHeader, StatTile } from "@arvindvivek/kl-web/look"
 import { PageHeader } from "@/components/lumina/page-header"
 import { Scoreboard } from "@/components/lumina/scoreboard"
 import { TeamBadge } from "@/components/lumina/team-badge"
@@ -9,7 +9,7 @@ import { getDb } from "@/lib/data"
 import { playerName } from "@/lib/data/db"
 import { gameDetail, scoreboard } from "@/lib/data/queries"
 import { mapLabel } from "@/lib/data/names"
-import { cn } from "@/lib/kl/cn"
+import { cn } from "@arvindvivek/kl-web/cn"
 
 type Props = { params: Promise<{ gameId: string }> }
 

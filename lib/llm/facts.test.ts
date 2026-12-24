@@ -6,7 +6,7 @@ import { matchReviewFacts, matchReviewFallback, playerFallback, roundFacts, roun
 import { buildChatFacts, chatFallbackAnswer } from "./chat-facts"
 import { COACH_SCHEMA, noteToMarkdown } from "./coach"
 import { CHAT_SCHEMA } from "./chat-facts"
-import { strictSchemaProblems } from "@/lib/kl/ai"
+import { strictSchemaProblems } from "@arvindvivek/kl-web/ai"
 
 const db = makeDb()
 const summary = seriesSummaryFrom(db, "series1", C9)!

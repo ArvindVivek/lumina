@@ -17,8 +17,8 @@ import {
   X,
   type LucideIcon,
 } from "lucide-react"
-import { Icon, ThemeToggle } from "@/components/kl"
-import { cn } from "@/lib/kl/cn"
+import { Icon, ThemeToggle } from "@arvindvivek/kl-web/look"
+import { cn } from "@arvindvivek/kl-web/cn"
 import { SiteFooter } from "./site-footer"
 import { ChatPanel } from "./chat-panel"
 

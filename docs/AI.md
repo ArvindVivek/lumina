@@ -19,7 +19,7 @@ recurring costs").
 ## Token plan
 
 - **Model:** Claude (`claude-haiku-5-5`) first, then OpenAI (`gpt-5.4-mini`, `reasoning_effort: "low"`) as
-  the fallback, both through `lib/kl/ai.ts` (KL Web 1.1.6), strict JSON
+  the fallback, both through `@arvindvivek/kl-web/ai` (KL Web 1.1.6), strict JSON
   schemas (`COACH_SCHEMA` in `lib/llm/coach.ts`, `CHAT_SCHEMA` in `lib/llm/chat-facts.ts`; both
   pinned by `lib/llm/facts.test.ts`).
 - **Input is computed summaries, never event logs.** Measured on the fixture (characters / 4):

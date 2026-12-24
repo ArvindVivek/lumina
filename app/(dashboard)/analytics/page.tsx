@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import { AlertTriangle, CheckCircle2, Sparkles, TriangleAlert } from "lucide-react"
-import { Badge, Card, EmptyState, Icon, SectionHeader } from "@/components/kl"
+import { Badge, Card, EmptyState, Icon, SectionHeader } from "@arvindvivek/kl-web/look"
 import { PageHeader } from "@/components/lumina/page-header"
 import { TeamBadge } from "@/components/lumina/team-badge"
 import { UrlPicker } from "@/components/lumina/url-picker"
@@ -11,7 +11,7 @@ import { getDb } from "@/lib/data"
 import { listSeries } from "@/lib/data/queries"
 import { mapLabel, tournamentLabel } from "@/lib/data/names"
 import { buildCoachingReport } from "@/lib/analytics/coaching-report"
-import { cn } from "@/lib/kl/cn"
+import { cn } from "@arvindvivek/kl-web/cn"
 
 export const metadata: Metadata = {
   title: "Match report",

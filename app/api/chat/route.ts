@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server"
 import { z } from "zod"
-import { AIError, generateJSON, toAIError } from "@/lib/kl/ai"
+import { AIError, generateJSON, toAIError } from "@arvindvivek/kl-web/ai"
 import { getDb } from "@/lib/data"
 import { buildChatFacts, chatFallbackAnswer, CHAT_SCHEMA } from "@/lib/llm/chat-facts"
 import { COACH_SYSTEM } from "@/lib/llm/coach"

@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import { notFound } from "next/navigation"
 import { ChevronRight, Sparkles } from "lucide-react"
-import { Button, Card, Icon, SectionHeader } from "@/components/kl"
+import { Button, Card, Icon, SectionHeader } from "@arvindvivek/kl-web/look"
 import { PageHeader } from "@/components/lumina/page-header"
 import { Scoreboard } from "@/components/lumina/scoreboard"
 import { TeamBadge } from "@/components/lumina/team-badge"
@@ -10,7 +10,7 @@ import { formatLabel, shortDate } from "@/components/lumina/format"
 import { getDb } from "@/lib/data"
 import { scoreboard, seriesRow } from "@/lib/data/queries"
 import { mapLabel, tournamentLabel } from "@/lib/data/names"
-import { cn } from "@/lib/kl/cn"
+import { cn } from "@arvindvivek/kl-web/cn"
 
 type Props = { params: Promise<{ seriesId: string }> }
 

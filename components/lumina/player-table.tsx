@@ -3,7 +3,7 @@
 import Link from "next/link"
 import { useMemo, useState } from "react"
 import { Search } from "lucide-react"
-import { Card, Chip, EmptyState, Icon } from "@/components/kl"
+import { Card, Chip, EmptyState, Icon } from "@arvindvivek/kl-web/look"
 import { agentLabel } from "@/lib/data/names"
 import type { PlayerRow } from "@/lib/data/queries"
 import { TeamBadge } from "./team-badge"

@@ -2,7 +2,7 @@
 
 import { useState, type FormEvent, type ReactNode } from "react"
 import { FlaskConical } from "lucide-react"
-import { Button, Card, Chip, EmptyState, Field, Input, Select } from "@/components/kl"
+import { Button, Card, Chip, EmptyState, Field, Input, Select } from "@arvindvivek/kl-web/look"
 import { ConfidenceBadge } from "@/components/lumina/insight-card"
 import { credits, pct } from "@/components/lumina/format"
 import { mapLabel } from "@/lib/data/names"

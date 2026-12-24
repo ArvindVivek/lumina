@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import { Coins, Crosshair, Hourglass, Repeat, Sparkles, Swords, Target, Users } from "lucide-react"
-import { Badge, Card, EmptyState, SectionHeader, StatTile } from "@/components/kl"
+import { Badge, Card, EmptyState, SectionHeader, StatTile } from "@arvindvivek/kl-web/look"
 import { PageHeader } from "@/components/lumina/page-header"
 import { InsightCard } from "@/components/lumina/insight-card"
 import { SeriesCard } from "@/components/lumina/series-card"

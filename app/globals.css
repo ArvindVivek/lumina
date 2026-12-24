@@ -1,5 +1,5 @@
 @import "tailwindcss";
-@import "../styles/kl-tokens.css";
+@import "@arvindvivek/kl-web/look.css";
 @import "../styles/theme.css";
 
 /* Lumina's own tokens on top of KL Web. Attack and defense get their own colours because a

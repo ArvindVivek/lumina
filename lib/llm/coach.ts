@@ -1,5 +1,5 @@
 import "server-only"
-import { AIError, generateJSON, toAIError } from "@/lib/kl/ai"
+import { AIError, generateJSON, toAIError } from "@arvindvivek/kl-web/ai"
 import type { CoachNote } from "./coach-types"
 
 export type { CoachNote, CoachPoint } from "./coach-types"

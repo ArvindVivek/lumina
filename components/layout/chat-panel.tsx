@@ -3,8 +3,8 @@
 import { usePathname } from "next/navigation"
 import { useEffect, useRef, useState, type FormEvent } from "react"
 import { ArrowUp, Info, MessageCircle, X } from "lucide-react"
-import { Icon } from "@/components/kl"
-import { cn } from "@/lib/kl/cn"
+import { Icon } from "@arvindvivek/kl-web/look"
+import { cn } from "@arvindvivek/kl-web/cn"
 
 interface Stat {
   label: string

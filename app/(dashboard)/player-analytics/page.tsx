@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import { Crosshair, Flame, HeartCrack, Repeat, Shield, Zap } from "lucide-react"
-import { Card, Chip, EmptyState, SectionHeader, StatTile } from "@/components/kl"
+import { Card, Chip, EmptyState, SectionHeader, StatTile } from "@arvindvivek/kl-web/look"
 import { PageHeader } from "@/components/lumina/page-header"
 import { InsightCard } from "@/components/lumina/insight-card"
 import { TeamBadge } from "@/components/lumina/team-badge"

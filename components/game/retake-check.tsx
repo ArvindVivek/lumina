@@ -1,8 +1,8 @@
 "use client"
 
 import { useEffect, useState } from "react"
-import { Card } from "@/components/kl"
-import { cn } from "@/lib/kl/cn"
+import { Card } from "@arvindvivek/kl-web/look"
+import { cn } from "@arvindvivek/kl-web/cn"
 import { credits, pct } from "@/components/lumina/format"
 
 interface Decision {

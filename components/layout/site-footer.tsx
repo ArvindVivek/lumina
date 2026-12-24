@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { COPYRIGHT } from "@/components/kl"
+import { COPYRIGHT } from "@arvindvivek/kl-web/look"
 import { RIOT_DISCLAIMER } from "@/lib/site"
 
 /** "© 2026 Kitchen Labs", the privacy and support links, and Riot's required fan-project notice. */

@@ -1,5 +1,5 @@
 import { ImageResponse } from "next/og";
-import { COPYRIGHT } from "@/components/kl/PageShell";
+import { COPYRIGHT } from "@arvindvivek/kl-web/look";
 import { site } from "@/lib/site";
 
 // The link-preview card (docs/web/seo-and-icons.md, step 4). Satori renders it: flexbox only,

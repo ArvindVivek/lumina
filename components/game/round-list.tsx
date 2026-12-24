@@ -2,8 +2,8 @@
 
 import { useState } from "react"
 import { Bomb, ChevronDown } from "lucide-react"
-import { Card, Icon } from "@/components/kl"
-import { cn } from "@/lib/kl/cn"
+import { Card, Icon } from "@arvindvivek/kl-web/look"
+import { cn } from "@arvindvivek/kl-web/cn"
 import { agentLabel, PHASE_LABELS, winConditionLabel } from "@/lib/data/names"
 import { credits } from "@/components/lumina/format"
 import { RetakeCheck } from "./retake-check"

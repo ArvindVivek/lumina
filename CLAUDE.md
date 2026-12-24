@@ -1,7 +1,7 @@
 # Lumina: operating manual
 
 VALORANT pro-match analytics + AI coach. Next.js 16.3 (App Router), React 19, Tailwind 4, KL Web
-1.1.9 (vendored in `components/kl`, `lib/kl`, `styles/kl-tokens.css`). Public showcase at
+(the package `@arvindvivek/kl-web`). Public showcase at
 https://lumina-ten-amber.vercel.app (Vercel project `lumina`, repo ArvindVivek/lumina, deploys from
 `main`). Web release standard: `kitchenlabs-kit/docs/standards/web-release-standard.md`.
 

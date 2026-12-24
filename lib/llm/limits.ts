@@ -1,5 +1,5 @@
 import "server-only"
-import { createRateLimiter, rateLimitKey, rateLimitedResponse } from "@/lib/kl/rate-limit"
+import { createRateLimiter, rateLimitKey, rateLimitedResponse } from "@arvindvivek/kl-web/rate-limit"
 
 /**
  * Per-visitor cap: 20 AI answers an hour covers a long review session and stops a script from

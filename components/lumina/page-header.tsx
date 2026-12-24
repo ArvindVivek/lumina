@@ -1,8 +1,8 @@
 import Link from "next/link"
 import type { ReactNode } from "react"
 import { ArrowLeft } from "lucide-react"
-import { Icon } from "@/components/kl"
-import { cn } from "@/lib/kl/cn"
+import { Icon } from "@arvindvivek/kl-web/look"
+import { cn } from "@arvindvivek/kl-web/cn"
 
 /** Page title block: optional back link, eyebrow, title, one-line description, and actions. */
 export function PageHeader({ title, description, eyebrow, back, actions, className }: {

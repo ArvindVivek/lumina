@@ -28,6 +28,9 @@ The hackathon's Supabase database was deleted. Lumina now reads one bundled file
 
 ## Develop
 
+Built with a private shared package, so this repo is for reading. Try the live app. On Kitchen Labs'
+own machines:
+
 ```bash
 npm install
 npm run dev          # http://localhost:3561

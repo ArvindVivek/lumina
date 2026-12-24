@@ -14,7 +14,7 @@ export const site = {
   slug: "lumina",
   /** A public showcase: robots.ts allows crawling and sitemap.ts lists the pages. */
   isPublic: true,
-  /** Must equal --bg in kl-tokens.css (light, dark) so browser chrome never flashes. */
+  /** Must equal --bg in the kit's look.css (light, dark) so browser chrome never flashes. */
   themeColor: { light: "#F2F4F9", dark: "#0B0F1A" },
   /** Share-card colours (Satori can't read CSS variables): the app's accent and neutrals. */
   card: { bg: "#F2F4F9", ink: "#121829", ink2: "#5A6479", accent: "#BE123C" },

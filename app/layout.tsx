@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next"
 import "./globals.css"
-import { KLProviders } from "@/components/kl"
-import { fontVariables } from "@/lib/kl/fonts"
+import { KLProviders } from "@arvindvivek/kl-web/look"
+import { fontVariables } from "@arvindvivek/kl-web/look/fonts"
 import { site } from "@/lib/site"
 
 export const metadata: Metadata = {
